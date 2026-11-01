@@ -29,9 +29,9 @@ const nextConfig: NextConfig = {
         permanent: true,
       },
       {
-        source: "/iptv-maroc",
+        source: "/iboplayer",
         has: [{ type: "host", value: "www.ondima.ma" }],
-        destination: "https://ondima.ma/iboplayer",
+        destination: "https://ondima.ma/iptv-maroc",
         permanent: true,
       },
       {
@@ -77,8 +77,8 @@ const nextConfig: NextConfig = {
         permanent: true,
       },
       {
-        source: "/iptv-maroc",
-        destination: "/iboplayer",
+        source: "/iboplayer",
+        destination: "/iptv-maroc",
         permanent: true,
       },
       {

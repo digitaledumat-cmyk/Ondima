@@ -16,7 +16,7 @@ type SitemapRoute = {
 /**
  * URLs indexables uniquement.
  * La racine `/`, `/tv` et `/iptv` redirigent vers `/pro` et ne sont pas listées.
- * `/iptv-maroc` redirige vers `/iboplayer`.
+ * `/iboplayer` redirige vers `/iptv-maroc`.
  * `/abonnement-iptv`, `/tarifs` et `/abonnement-iptv-maroc` redirigent vers `/abonnement-iptv-pro`.
  */
 const SITEMAP_ROUTES: SitemapRoute[] = [
@@ -49,7 +49,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       route.path !== "/" &&
       route.path !== "/tv" &&
       route.path !== "/iptv" &&
-      route.path !== "/iptv-maroc" &&
+      route.path !== "/iboplayer" &&
       route.path !== "/abonnement-iptv" &&
       route.path !== "/abonnement-iptv-maroc" &&
       route.path !== "/tarifs",

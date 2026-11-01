@@ -8,7 +8,7 @@ import WhatsAppReviews from "@/components/WhatsAppReviews";
 import PageHero from "@/components/layout/PageHero";
 import SiteShell from "@/components/layout/SiteShell";
 import SeoContentBlock from "@/components/seo/SeoContentBlock";
-import { GUARANTEE_TAGLINE, PRICING_PATH, WHATSAPP_URL } from "@/lib/constants";
+import { GUARANTEE_TAGLINE, LANDING_PATH, PRICING_PATH, WHATSAPP_URL } from "@/lib/constants";
 import {
   iptvMarocCities,
   iptvMarocDevices,
@@ -17,18 +17,18 @@ import {
   iptvMarocSeoIntro,
   iptvMarocStrengths,
 } from "@/lib/iptv-maroc";
-import { createMetadata } from "@/lib/metadata";
+import { absoluteUrl, createMetadata } from "@/lib/metadata";
 
 const LANDING_TITLE = "IPTV Maroc 2026 | Meilleur abonnement stable 4K | Ondima";
 const LANDING_DESCRIPTION =
   "IPTV Maroc stable pour Casablanca, Rabat, Marrakech, Tanger, Fès et Agadir. Smart TV, Android et Firestick, activation WhatsApp, dès 300 dhs.";
-const LANDING_CANONICAL = "https://ondima.ma/iboplayer";
+const LANDING_CANONICAL = absoluteUrl(LANDING_PATH);
 
 export const metadata: Metadata = {
   ...createMetadata({
     title: LANDING_TITLE,
     description: LANDING_DESCRIPTION,
-    path: "/iboplayer",
+    path: LANDING_PATH,
     keywords: [
     "IPTV Maroc",
     "meilleur IPTV Maroc",

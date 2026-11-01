@@ -5,8 +5,8 @@ export const WHATSAPP_DISPLAY = "+212 600-184186";
 /** Page d'accueil. `/`, `/iptv` et `/tv` redirigent en permanence vers cette URL. */
 export const HOME_PATH = "/pro";
 
-/** Landing IPTV Maroc. `/iptv-maroc` redirige en permanence vers cette URL. */
-export const LANDING_PATH = "/iboplayer";
+/** Landing IPTV Maroc. `/iboplayer` redirige en permanence vers cette URL. */
+export const LANDING_PATH = "/iptv-maroc";
 
 /** Page tarifs. `/abonnement-iptv`, `/tarifs` et `/abonnement-iptv-maroc` redirigent ici. */
 export const PRICING_PATH = "/abonnement-iptv-pro";
