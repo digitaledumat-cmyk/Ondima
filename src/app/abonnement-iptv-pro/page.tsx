@@ -15,7 +15,7 @@ import {
 
 const PRICING_TITLE = "Tarifs IPTV Maroc 2026 | Packs Pro, Ultra, VIP | Ondima";
 const PRICING_DESCRIPTION =
-  "Trois formules annuelles : Pack Pro 300 dhs, Ultra 450 dhs et VIP 600 dhs. Serveurs VPS, activation WhatsApp et garantie 45 jours.";
+  "Prix d'un abonnement IPTV Maroc : Pack Pro 300 dhs, Ultra 450 dhs et VIP 600 dhs par an. Activation WhatsApp et garantie 45 jours.";
 const PRICING_CANONICAL = "https://ondima.ma/abonnement-iptv-pro";
 
 export const metadata: Metadata = {

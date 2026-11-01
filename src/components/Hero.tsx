@@ -31,14 +31,14 @@ export default function Hero() {
         <div className="grid items-center gap-10 lg:grid-cols-2 lg:gap-12 xl:gap-16">
           <div className="space-y-6 lg:space-y-7">
             <p className="text-xs font-medium tracking-[0.2em] text-zinc-500 uppercase drop-shadow-[0_4px_12px_rgba(0,0,0,1)]">
-              Ondima.ma/pro · Maroc 2026
+              IPTV Maroc · 2026
             </p>
 
             <h1
               id="titre-accueil"
               className="text-4xl leading-[1.1] font-extrabold tracking-tight text-white drop-shadow-[0_4px_12px_rgba(0,0,0,1)] sm:text-5xl xl:text-[3.25rem]"
             >
-              Abonnement IPTV Maroc 2026 : premium HD/4K sans coupure
+              IPTV Maroc 2026 : abonnement premium HD/4K sans coupure
             </h1>
 
             <p className="text-lg font-semibold text-cta-orange drop-shadow-[0_4px_12px_rgba(0,0,0,1)] sm:text-xl">

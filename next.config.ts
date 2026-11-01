@@ -29,10 +29,40 @@ const nextConfig: NextConfig = {
         permanent: true,
       },
       {
+        source: "/iptv-maroc",
+        has: [{ type: "host", value: "www.ondima.ma" }],
+        destination: "https://ondima.ma/iboplayer",
+        permanent: true,
+      },
+      {
+        source: "/iptv",
+        has: [{ type: "host", value: "www.ondima.ma" }],
+        destination: "https://ondima.ma/pro",
+        permanent: true,
+      },
+      {
+        source: "/tv",
+        has: [{ type: "host", value: "www.ondima.ma" }],
+        destination: "https://ondima.ma/pro",
+        permanent: true,
+      },
+      {
         source: "/abonnement-iptv-maroc",
         has: [{ type: "host", value: "www.ondima.ma" }],
         destination: "https://ondima.ma/abonnement-iptv-pro",
-        statusCode: 301,
+        permanent: true,
+      },
+      {
+        source: "/abonnement-iptv",
+        has: [{ type: "host", value: "www.ondima.ma" }],
+        destination: "https://ondima.ma/abonnement-iptv-pro",
+        permanent: true,
+      },
+      {
+        source: "/tarifs",
+        has: [{ type: "host", value: "www.ondima.ma" }],
+        destination: "https://ondima.ma/abonnement-iptv-pro",
+        permanent: true,
       },
       {
         source: "/",
@@ -47,9 +77,34 @@ const nextConfig: NextConfig = {
         permanent: true,
       },
       {
+        source: "/iptv-maroc",
+        destination: "/iboplayer",
+        permanent: true,
+      },
+      {
+        source: "/iptv",
+        destination: "/pro",
+        permanent: true,
+      },
+      {
+        source: "/tv",
+        destination: "/pro",
+        permanent: true,
+      },
+      {
         source: "/abonnement-iptv-maroc",
         destination: "/abonnement-iptv-pro",
-        statusCode: 301,
+        permanent: true,
+      },
+      {
+        source: "/abonnement-iptv",
+        destination: "/abonnement-iptv-pro",
+        permanent: true,
+      },
+      {
+        source: "/tarifs",
+        destination: "/abonnement-iptv-pro",
+        permanent: true,
       },
       {
         source: "/",

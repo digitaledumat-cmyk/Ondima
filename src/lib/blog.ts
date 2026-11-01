@@ -226,19 +226,19 @@ export const blogPosts: BlogPost[] = [
     readTime: "6 min",
   },
   {
-    slug: "iptv-subscription-uk-comparatif",
-    title: "IPTV subscription UK : comment Ondima rivalise avec les leaders",
+    slug: "iptv-maroc-mre-europe",
+    title: "IPTV Maroc pour les MRE : France, Belgique et Espagne",
     excerpt:
-      "Analyse des critères uptime, latence et catalogue pour une IPTV subscription UK fiable. Ondima parmi les best IPTV services pour les expatriés.",
+      "Comment garder un abonnement IPTV Maroc stable depuis l'Europe : débit, prix en euros et activation WhatsApp.",
     category: "International",
     date: "25 mai 2026",
     readTime: "7 min",
   },
   {
-    slug: "best-iptv-services-2026",
-    title: "Best IPTV services 2026 : le guide des IPTV service providers",
+    slug: "iptv-maroc-prix-2026",
+    title: "Prix IPTV Maroc 2026 : Pack Pro, Ultra et VIP",
     excerpt:
-      "Comparatif des IPTV service providers : anti-freeze, support, VOD et prix. Pourquoi Ondima se classe dans le top best IPTV du marché francophone.",
+      "Comparer les tarifs d'un abonnement IPTV Maroc : 300, 450 et 600 dhs par an, nombre d'appareils et garantie 45 jours.",
     category: "Comparatif",
     date: "18 mai 2026",
     readTime: "9 min",

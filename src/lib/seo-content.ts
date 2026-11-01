@@ -60,10 +60,10 @@ export const guideSeoIntro = {
 };
 
 export const blogSeoIntro = {
-  title: "Comparatifs internationaux & expertise streaming",
+  title: "Guides IPTV Maroc : prix, installation et stabilité",
   paragraphs: [
-    "Notre blog analyse les tendances des best IPTV services et positionne Ondima parmi les IPTV service providers les plus fiables du marché francophone et anglophone.",
-    "Des guides dédiés à l'IPTV subscription UK, aux protocoles de routage CDN et aux critères pour identifier le best IPTV en 2026 : uptime, anti-freeze, catalogue VOD et support réactif.",
+    "Le blog Ondima explique comment choisir un abonnement IPTV Maroc : prix public, nombre d'appareils, qualité 4K et support joignable après le paiement.",
+    "Les guides couvrent la Smart TV, le Firestick, le débit fibre Maroc Telecom, Orange et Inwi, et les critères d'un IPTV Maroc stable en 2026 et 2027.",
   ],
 };
 

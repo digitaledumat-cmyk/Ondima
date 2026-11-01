@@ -15,8 +15,9 @@ type SitemapRoute = {
 
 /**
  * URLs indexables uniquement.
- * La racine `/` redirige de façon permanente vers `/pro` et n'est pas listée.
- * `/abonnement-iptv-maroc` redirige en 301 vers `/abonnement-iptv-pro` et ne figure pas ici.
+ * La racine `/`, `/tv` et `/iptv` redirigent vers `/pro` et ne sont pas listées.
+ * `/iptv-maroc` redirige vers `/iboplayer`.
+ * `/abonnement-iptv`, `/tarifs` et `/abonnement-iptv-maroc` redirigent vers `/abonnement-iptv-pro`.
  */
 const SITEMAP_ROUTES: SitemapRoute[] = [
   { path: "/pro", priority: 1.0, changeFrequency: "daily" },

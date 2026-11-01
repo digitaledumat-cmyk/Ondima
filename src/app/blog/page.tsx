@@ -18,8 +18,8 @@ export const metadata: Metadata = createMetadata({
     "iptv maroc",
     "abonnement iptv maroc",
     "iptv maroc légal",
-    "IPTV subscription UK",
-    "best IPTV services",
+    "iptv maroc 2027",
+    "meilleur iptv maroc",
   ],
 });
 

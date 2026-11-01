@@ -14,9 +14,9 @@ import Support from "@/components/Support";
 import TrialForm from "@/components/TrialForm";
 import { createMetadata, HOME_KEYWORDS } from "@/lib/metadata";
 
-const HOME_TITLE = "Abonnement IPTV Maroc 4K Stable & Sans Coupure | Ondima";
+const HOME_TITLE = "IPTV Maroc | Abonnement 4K stable sans coupure | Ondima";
 const HOME_DESCRIPTION =
-  "Abonnement IPTV Maroc Premium. Chaînes live, sport, VOD 4K ultra-stable, anti-freeze et support WhatsApp 24/7. Packs dès 300 DH/an, garantie 45 jours.";
+  "IPTV Maroc premium : chaînes live, sport et VOD 4K, anti-freeze et support WhatsApp 24/7. Packs dès 300 DH/an, garantie 45 jours.";
 const HOME_CANONICAL = "https://ondima.ma/pro";
 
 export const metadata: Metadata = {

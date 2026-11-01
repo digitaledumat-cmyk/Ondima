@@ -19,9 +19,9 @@ import {
 } from "@/lib/iptv-maroc";
 import { createMetadata } from "@/lib/metadata";
 
-const LANDING_TITLE = "IPTV Maroc | Couverture des villes et appareils | Ondima";
+const LANDING_TITLE = "IPTV Maroc 2026 | Meilleur abonnement stable 4K | Ondima";
 const LANDING_DESCRIPTION =
-  "Couverture IPTV à Casablanca, Rabat, Marrakech, Tanger, Fès et Agadir. Smart TV, Android et Firestick, avec activation WhatsApp.";
+  "IPTV Maroc stable pour Casablanca, Rabat, Marrakech, Tanger, Fès et Agadir. Smart TV, Android et Firestick, activation WhatsApp, dès 300 dhs.";
 const LANDING_CANONICAL = "https://ondima.ma/iboplayer";
 
 export const metadata: Metadata = {
@@ -63,7 +63,7 @@ export default function IptvMarocPage() {
       <main id="contenu">
         <PageHero
           label="IPTV Maroc · 2026"
-          title="IPTV Maroc : couverture des villes et appareils"
+          title="IPTV Maroc : le meilleur abonnement stable et 4K"
           description="Découvrez Ondima — abonnement IPTV Maroc premium, image HD/FHD/4K, Anti-freeze, activation WhatsApp et support rapide. Formules dès 300 dhs/an."
         />
 
