@@ -6,8 +6,8 @@ import TrustBadge from "@/components/TrustBadge";
 import SiteShell from "@/components/layout/SiteShell";
 import Breadcrumbs from "@/components/seo/Breadcrumbs";
 import SeoContentBlock from "@/components/seo/SeoContentBlock";
-import { HOME_PATH, WHATSAPP_URL } from "@/lib/constants";
-import { createMetadata } from "@/lib/metadata";
+import { HOME_PATH, PRICING_PATH, WHATSAPP_URL } from "@/lib/constants";
+import { absoluteUrl, createMetadata } from "@/lib/metadata";
 import {
   abonnementPricingSeo,
   abonnementSeoIntro,
@@ -16,13 +16,13 @@ import {
 const PRICING_TITLE = "Tarifs IPTV Maroc 2026 | Packs Pro, Ultra, VIP | Ondima";
 const PRICING_DESCRIPTION =
   "Prix d'un abonnement IPTV Maroc : Pack Pro 300 dhs, Ultra 450 dhs et VIP 600 dhs par an. Activation WhatsApp et garantie 45 jours.";
-const PRICING_CANONICAL = "https://ondima.ma/abonnement-iptv-pro";
+const PRICING_CANONICAL = absoluteUrl(PRICING_PATH);
 
 export const metadata: Metadata = {
   ...createMetadata({
     title: PRICING_TITLE,
     description: PRICING_DESCRIPTION,
-    path: "/abonnement-iptv-pro",
+    path: PRICING_PATH,
     keywords: [
       "tarifs IPTV Maroc",
       "prix IPTV Maroc",

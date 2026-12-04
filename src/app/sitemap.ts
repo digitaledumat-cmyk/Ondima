@@ -17,7 +17,7 @@ type SitemapRoute = {
  * URLs indexables uniquement.
  * La racine `/`, `/tv` et `/iptv` redirigent vers `/pro` et ne sont pas listées.
  * `/iboplayer` redirige vers `/iptv-maroc`.
- * `/abonnement-iptv`, `/tarifs` et `/abonnement-iptv-maroc` redirigent vers `/abonnement-iptv-pro`.
+ * `/abonnement-iptv-pro`, `/abonnement-iptv` et `/tarifs` redirigent vers `/abonnement-iptv-maroc`.
  */
 const SITEMAP_ROUTES: SitemapRoute[] = [
   { path: "/pro", priority: 1.0, changeFrequency: "daily" },
@@ -51,7 +51,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       route.path !== "/iptv" &&
       route.path !== "/iboplayer" &&
       route.path !== "/abonnement-iptv" &&
-      route.path !== "/abonnement-iptv-maroc" &&
+      route.path !== "/abonnement-iptv-pro" &&
       route.path !== "/tarifs",
   ).map((route) => ({
     url: absoluteUrl(route.path),

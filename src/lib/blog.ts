@@ -66,7 +66,7 @@ export const blogPosts: BlogPost[] = [
     ],
     source: {
       label: "Tarifs Ondima — Abonnement IPTV Maroc",
-      href: "https://ondima.ma/abonnement-iptv-pro",
+      href: "https://ondima.ma/abonnement-iptv-maroc",
     },
     intro: [
       "Jusqu'ici, chercher un IPTV Maroc rimait souvent avec un vendeur anonyme, un prix flou et zéro recours. En 2027, l'abonné peut exiger l'inverse : un site identifié, un tarif public et un support qui répond après le paiement.",
@@ -129,7 +129,7 @@ export const blogPosts: BlogPost[] = [
           "Ondima se positionne comme fournisseur IPTV Maroc premium : packs clairs, 4K, anti-freeze, garantie 45 jours, activation en quelques minutes. Les tarifs sont sur une seule page, le guide d'installation est public, et le support WhatsApp reste joignable après la commande.",
         ],
         bullets: [
-          "Vérifiez l'URL canonique des tarifs (chez Ondima : /abonnement-iptv-pro)",
+          "Vérifiez l'URL canonique des tarifs (chez Ondima : /abonnement-iptv-maroc)",
           "Lisez le guide Smart TV / Android avant de payer",
           "Refusez les offres qui cachent le nombre d'écrans ou la durée",
           "Gardez une trace du paiement et du contact support",

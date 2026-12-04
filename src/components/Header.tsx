@@ -24,6 +24,7 @@ function isActive(pathname: string, href: string) {
   if (href === PRICING_PATH) {
     return (
       pathname === PRICING_PATH ||
+      pathname === "/abonnement-iptv-pro" ||
       pathname === "/abonnement-iptv" ||
       pathname === "/tarifs"
     );

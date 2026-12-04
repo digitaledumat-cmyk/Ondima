@@ -8,8 +8,8 @@ export const HOME_PATH = "/pro";
 /** Landing IPTV Maroc. `/iboplayer` redirige en permanence vers cette URL. */
 export const LANDING_PATH = "/iptv-maroc";
 
-/** Page tarifs. `/abonnement-iptv`, `/tarifs` et `/abonnement-iptv-maroc` redirigent ici. */
-export const PRICING_PATH = "/abonnement-iptv-pro";
+/** Page tarifs. `/abonnement-iptv-pro`, `/abonnement-iptv` et `/tarifs` redirigent ici. */
+export const PRICING_PATH = "/abonnement-iptv-maroc";
 
 export const GUARANTEE_TAGLINE =
   "Satisfait ou remboursé sous 45 jours — serveurs garantis durant toute la période de l'abonnement";

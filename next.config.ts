@@ -47,21 +47,21 @@ const nextConfig: NextConfig = {
         permanent: true,
       },
       {
-        source: "/abonnement-iptv-maroc",
+        source: "/abonnement-iptv-pro",
         has: [{ type: "host", value: "www.ondima.ma" }],
-        destination: "https://ondima.ma/abonnement-iptv-pro",
+        destination: "https://ondima.ma/abonnement-iptv-maroc",
         permanent: true,
       },
       {
         source: "/abonnement-iptv",
         has: [{ type: "host", value: "www.ondima.ma" }],
-        destination: "https://ondima.ma/abonnement-iptv-pro",
+        destination: "https://ondima.ma/abonnement-iptv-maroc",
         permanent: true,
       },
       {
         source: "/tarifs",
         has: [{ type: "host", value: "www.ondima.ma" }],
-        destination: "https://ondima.ma/abonnement-iptv-pro",
+        destination: "https://ondima.ma/abonnement-iptv-maroc",
         permanent: true,
       },
       {
@@ -92,18 +92,18 @@ const nextConfig: NextConfig = {
         permanent: true,
       },
       {
-        source: "/abonnement-iptv-maroc",
-        destination: "/abonnement-iptv-pro",
+        source: "/abonnement-iptv-pro",
+        destination: "/abonnement-iptv-maroc",
         permanent: true,
       },
       {
         source: "/abonnement-iptv",
-        destination: "/abonnement-iptv-pro",
+        destination: "/abonnement-iptv-maroc",
         permanent: true,
       },
       {
         source: "/tarifs",
-        destination: "/abonnement-iptv-pro",
+        destination: "/abonnement-iptv-maroc",
         permanent: true,
       },
       {
