@@ -31,19 +31,19 @@ const nextConfig: NextConfig = {
       {
         source: "/iboplayer",
         has: [{ type: "host", value: "www.ondima.ma" }],
-        destination: "https://ondima.ma/iptv-maroc",
+        destination: "https://ondima.ma/fr/iptv-maroc",
         permanent: true,
       },
       {
         source: "/iptv",
         has: [{ type: "host", value: "www.ondima.ma" }],
-        destination: "https://ondima.ma/pro",
+        destination: "https://ondima.ma/fr",
         permanent: true,
       },
       {
         source: "/tv",
         has: [{ type: "host", value: "www.ondima.ma" }],
-        destination: "https://ondima.ma/pro",
+        destination: "https://ondima.ma/fr",
         permanent: true,
       },
       {
@@ -67,7 +67,19 @@ const nextConfig: NextConfig = {
       {
         source: "/",
         has: [{ type: "host", value: "www.ondima.ma" }],
-        destination: "https://ondima.ma/pro",
+        destination: "https://ondima.ma/fr",
+        permanent: true,
+      },
+      {
+        source: "/pro",
+        has: [{ type: "host", value: "www.ondima.ma" }],
+        destination: "https://ondima.ma/fr",
+        permanent: true,
+      },
+      {
+        source: "/iptv-maroc",
+        has: [{ type: "host", value: "www.ondima.ma" }],
+        destination: "https://ondima.ma/fr/iptv-maroc",
         permanent: true,
       },
       {
@@ -78,17 +90,27 @@ const nextConfig: NextConfig = {
       },
       {
         source: "/iboplayer",
-        destination: "/iptv-maroc",
+        destination: "/fr/iptv-maroc",
+        permanent: true,
+      },
+      {
+        source: "/iptv-maroc",
+        destination: "/fr/iptv-maroc",
         permanent: true,
       },
       {
         source: "/iptv",
-        destination: "/pro",
+        destination: "/fr",
         permanent: true,
       },
       {
         source: "/tv",
-        destination: "/pro",
+        destination: "/fr",
+        permanent: true,
+      },
+      {
+        source: "/pro",
+        destination: "/fr",
         permanent: true,
       },
       {
@@ -108,7 +130,7 @@ const nextConfig: NextConfig = {
       },
       {
         source: "/",
-        destination: "/pro",
+        destination: "/fr",
         permanent: true,
       },
     ];

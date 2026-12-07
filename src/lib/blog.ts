@@ -138,7 +138,7 @@ export const blogPosts: BlogPost[] = [
       {
         heading: "Ondima, spécialiste IPTV Maroc : ce que vous achetez concrètement",
         paragraphs: [
-          "Ondima est un opérateur IPTV Maroc centré sur la stabilité et le SAV. L'accueil est ondima.ma/pro, la page IPTV Maroc explique l'offre, et les tarifs sont regroupés sur une seule page.",
+          "Ondima est un opérateur IPTV Maroc centré sur la stabilité et le SAV. L'accueil est ondima.ma/fr, la page IPTV Maroc est ondima.ma/fr/iptv-maroc, et les tarifs sont regroupés sur une seule page.",
           "Vous achetez un abonnement IPTV Maroc annuel, activé sur WhatsApp, installable sur Smart TV, Android, Firestick ou boîtier, avec une ligne directe si l'image freeze. Pour la diaspora, les prix Europe sont affichés à côté des dirhams : pas de surprise à la commande depuis Paris, Madrid ou Bruxelles.",
         ],
       },
