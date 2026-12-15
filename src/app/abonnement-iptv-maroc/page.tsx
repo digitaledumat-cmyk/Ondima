@@ -7,7 +7,7 @@ import SiteShell from "@/components/layout/SiteShell";
 import Breadcrumbs from "@/components/seo/Breadcrumbs";
 import SeoContentBlock from "@/components/seo/SeoContentBlock";
 import { HOME_PATH, PRICING_PATH, WHATSAPP_URL } from "@/lib/constants";
-import { absoluteUrl, createMetadata } from "@/lib/metadata";
+import { createMetadata } from "@/lib/metadata";
 import {
   abonnementPricingSeo,
   abonnementSeoIntro,
@@ -16,32 +16,19 @@ import {
 const PRICING_TITLE = "Tarifs IPTV Maroc 2026 | Packs Pro, Ultra, VIP | Ondima";
 const PRICING_DESCRIPTION =
   "Prix d'un abonnement IPTV Maroc : Pack Pro 300 dhs, Ultra 450 dhs et VIP 600 dhs par an. Activation WhatsApp et garantie 45 jours.";
-const PRICING_CANONICAL = absoluteUrl(PRICING_PATH);
 
-export const metadata: Metadata = {
-  ...createMetadata({
-    title: PRICING_TITLE,
-    description: PRICING_DESCRIPTION,
-    path: PRICING_PATH,
-    keywords: [
-      "tarifs IPTV Maroc",
-      "prix IPTV Maroc",
-      "pack IPTV Maroc",
-      "acheter IPTV Maroc",
-      "formules IPTV Ondima",
-    ],
-  }),
-  alternates: { canonical: PRICING_CANONICAL },
-  openGraph: {
-    title: PRICING_TITLE,
-    description: PRICING_DESCRIPTION,
-    url: PRICING_CANONICAL,
-  },
-  twitter: {
-    title: PRICING_TITLE,
-    description: PRICING_DESCRIPTION,
-  },
-};
+export const metadata: Metadata = createMetadata({
+  title: PRICING_TITLE,
+  description: PRICING_DESCRIPTION,
+  path: PRICING_PATH,
+  keywords: [
+    "tarifs IPTV Maroc",
+    "prix IPTV Maroc",
+    "pack IPTV Maroc",
+    "acheter IPTV Maroc",
+    "formules IPTV Ondima",
+  ],
+});
 
 function WhatsAppIcon({ className }: { className?: string }) {
   return (

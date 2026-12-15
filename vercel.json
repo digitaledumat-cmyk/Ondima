@@ -55,6 +55,12 @@
       "permanent": true
     },
     {
+      "source": "/guide-installation",
+      "has": [{ "type": "host", "value": "www.ondima.ma" }],
+      "destination": "https://ondima.ma/guide",
+      "permanent": true
+    },
+    {
       "source": "/:path*",
       "has": [{ "type": "host", "value": "www.ondima.ma" }],
       "destination": "https://ondima.ma/:path*",
@@ -98,6 +104,11 @@
     {
       "source": "/tarifs",
       "destination": "/abonnement-iptv-maroc",
+      "permanent": true
+    },
+    {
+      "source": "/guide-installation",
+      "destination": "/guide",
       "permanent": true
     },
     {

@@ -17,19 +17,17 @@ import {
   iptvMarocSeoIntro,
   iptvMarocStrengths,
 } from "@/lib/iptv-maroc";
-import { absoluteUrl, createMetadata } from "@/lib/metadata";
+import { createMetadata } from "@/lib/metadata";
 
 const LANDING_TITLE = "IPTV Maroc 2026 | Meilleur abonnement stable 4K | Ondima";
 const LANDING_DESCRIPTION =
   "IPTV Maroc stable pour Casablanca, Rabat, Marrakech, Tanger, Fès et Agadir. Smart TV, Android et Firestick, activation WhatsApp, dès 300 dhs.";
-const LANDING_CANONICAL = absoluteUrl(LANDING_PATH);
 
-export const metadata: Metadata = {
-  ...createMetadata({
-    title: LANDING_TITLE,
-    description: LANDING_DESCRIPTION,
-    path: LANDING_PATH,
-    keywords: [
+export const metadata: Metadata = createMetadata({
+  title: LANDING_TITLE,
+  description: LANDING_DESCRIPTION,
+  path: LANDING_PATH,
+  keywords: [
     "IPTV Maroc",
     "meilleur IPTV Maroc",
     "abonnement IPTV Maroc",
@@ -38,18 +36,7 @@ export const metadata: Metadata = {
     "support IPTV WhatsApp",
     "IPTV 4K Maroc",
   ],
-  }),
-  alternates: { canonical: LANDING_CANONICAL },
-  openGraph: {
-    title: LANDING_TITLE,
-    description: LANDING_DESCRIPTION,
-    url: LANDING_CANONICAL,
-  },
-  twitter: {
-    title: LANDING_TITLE,
-    description: LANDING_DESCRIPTION,
-  },
-};
+});
 
 export default function IptvMarocPage() {
   const faqItems = iptvMarocFaq.map((item) => ({

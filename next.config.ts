@@ -83,6 +83,12 @@ const nextConfig: NextConfig = {
         permanent: true,
       },
       {
+        source: "/guide-installation",
+        has: [{ type: "host", value: "www.ondima.ma" }],
+        destination: "https://ondima.ma/guide",
+        permanent: true,
+      },
+      {
         source: "/:path*",
         has: [{ type: "host", value: "www.ondima.ma" }],
         destination: "https://ondima.ma/:path*",

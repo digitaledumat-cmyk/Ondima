@@ -23,7 +23,8 @@ export function organizationGraph() {
         "@type": "Organization",
         "@id": ORG_ID,
         name: SITE_NAME,
-        url: absoluteUrl(HOME_PATH),
+        // Identité organisation = domaine apex ; la home canonique reste /fr.
+        url: SITE_URL,
         logo: {
           "@type": "ImageObject",
           url: absoluteUrl("/icon.png"),

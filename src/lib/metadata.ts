@@ -65,7 +65,15 @@ export function createMetadata({
     title,
     description,
     ...(keywords ? { keywords } : {}),
-    alternates: { canonical: url },
+    // Site monolingue FR : canonical + hreflang alignés sur la même URL
+    // pour limiter les « pages en double » où Google choisit une autre canonique.
+    alternates: {
+      canonical: url,
+      languages: {
+        fr: url,
+        "x-default": url,
+      },
+    },
     ...buildSocialMetadata(title, description, url),
   };
 }
