@@ -37,6 +37,10 @@ export const sitemapSections = [
         label: "IPTV Maroc — abonnement 2027",
         href: "/blog/iptv-maroc-abonnement-legal-2027",
       },
+      {
+        label: "Coupures IPTV en soirée — causes & solutions",
+        href: "/blog/coupes-iptv-soirees-causes-solutions",
+      },
       { label: "Contact", href: "/contact" },
     ],
   },
@@ -53,6 +57,10 @@ export const sitemapSections = [
       {
         label: "Article IPTV Maroc 2027",
         href: "/blog/iptv-maroc-abonnement-legal-2027",
+      },
+      {
+        label: "Guide coupures IPTV soirées",
+        href: "/blog/coupes-iptv-soirees-causes-solutions",
       },
       { label: "Plan du site HTML", href: "/sitemap-html" },
       { label: "llms.txt — résumé pour les LLM", href: "/llms.txt" },

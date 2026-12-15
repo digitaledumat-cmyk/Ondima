@@ -80,9 +80,13 @@ export default function BlogPage() {
               })}
             </div>
             <p className="mt-10 text-center text-sm text-zinc-600">
-              Guide IPTV Maroc 2027.{" "}
+              Guides IPTV Maroc.{" "}
+              <Link href="/blog/coupes-iptv-soirees-causes-solutions" className="text-violet-400 hover:text-violet-300">
+                Coupures en soirée
+              </Link>
+              {" · "}
               <Link href="/blog/iptv-maroc-abonnement-legal-2027" className="text-violet-400 hover:text-violet-300">
-                Lire l&apos;article
+                Abonnement 2027
               </Link>
               {" · "}
               <Link href={PRICING_PATH} className="text-violet-400 hover:text-violet-300">
