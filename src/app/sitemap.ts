@@ -21,7 +21,9 @@ type SitemapRoute = {
  */
 const SITEMAP_ROUTES: SitemapRoute[] = [
   { path: HOME_PATH, priority: 1.0, changeFrequency: "daily" },
-  { path: LANDING_PATH, priority: 0.95, changeFrequency: "weekly" },
+  // Landing SEO distincte de l'accueil : priorité un cran sous /fr pour
+  // réduire la concurrence canonique « /fr » vs « /fr/iptv-maroc ».
+  { path: LANDING_PATH, priority: 0.85, changeFrequency: "weekly" },
   { path: PRICING_PATH, priority: 0.9, changeFrequency: "weekly" },
   { path: "/fonctionnalites", priority: 0.8, changeFrequency: "weekly" },
   { path: "/guide", priority: 0.8, changeFrequency: "weekly" },
