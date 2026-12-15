@@ -176,6 +176,7 @@ Contact : WhatsApp ${WHATSAPP_DISPLAY} (${WHATSAPP_URL}) · e-mail ${GEO_EMAIL}.
 - [Contact](${absoluteUrl("/contact")}) : WhatsApp et e-mail.
 - [Blog](${absoluteUrl("/blog")}) : guides pour choisir un abonnement.
 - [IPTV Maroc 2027](${absoluteUrl("/blog/iptv-maroc-abonnement-legal-2027")}) : critères pour choisir un abonnement IPTV Maroc clair et stable.
+- [Coupures IPTV en soirée](${absoluteUrl("/blog/coupes-iptv-soirees-causes-solutions")}) : causes du buffering aux heures de pointe et solutions anti-freeze.
 - [Plan du site HTML](${absoluteUrl("/sitemap-html")}) : index humain des pages.
 
 ## Tarifs 2026
